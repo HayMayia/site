@@ -1,0 +1,31 @@
+name: Enable Pages
+
+on:
+  push:
+    branches: [arena/8ca2a745-site]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  enable:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable GitHub Pages for this repository
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Report Pages configuration
+        run: gh api "repos/$GITHUB_REPOSITORY/pages"
+        env:
+          GH_TOKEN: ${{ github.token }}
