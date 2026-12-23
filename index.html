@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hush, Wren: a first-person horror game for Android and VR</title>
+<meta name="description" content="One night in Vesper House. Find five wax cylinders, wind the music box, and do not let her hear you. Download the Android APK.">
+<meta name="theme-color" content="#070807">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@theme {
+  --font-serif: "IM Fell DW Pica", Georgia, serif;
+  --color-ink: #070807;
+  --color-paper: #d9d2c0;
+  --color-dim: #a39c8a;
+  --color-line: #2b2a25;
+  --color-ember: #c2452d;
+}
+</style>
+<style>
+html { background: #070807; scroll-behavior: smooth; }
+body { font-family: "IM Fell DW Pica", Georgia, serif; color: #d9d2c0; font-size: 1.1875rem; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+::selection { background: #c2452d; color: #fff8e6; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #d9d2c0; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="relative isolate flex min-h-[92svh] flex-col justify-end overflow-hidden px-6 pb-14 sm:px-12 lg:px-20 lg:pb-20">
+    <img src="site/hall.jpg" alt="A torch beam down a ruined corridor. At the far end a tall woman in a nightgown stands with her head tilted." fetchpriority="high" class="absolute inset-0 -z-20 h-full w-full object-cover object-[72%_50%]">
+    <div class="absolute inset-0 -z-10 bg-[linear-gradient(to_top,#070807_2%,rgba(7,8,7,.55)_45%,rgba(7,8,7,.1))]"></div>
+    <h1 class="text-[clamp(4rem,12vw,9.5rem)] leading-[0.9] tracking-[-0.02em]">Hush, Wren</h1>
+    <p class="mt-6 max-w-[34rem] text-xl leading-snug sm:text-2xl">
+      One night in Vesper House. Find five wax cylinders, wind the music box, and do not let her hear you.
+    </p>
+    <div class="mt-9 flex flex-wrap items-center gap-x-8 gap-y-5">
+      <a href="https://drive.google.com/uc?export=download&amp;id=13PhtXSu3939Jp39O_SVtwYReT-GJu6hE&amp;confirm=t" class="bg-paper px-7 py-4 text-xl leading-none text-ink transition-colors hover:bg-[#fff8e6]">
+        Download the APK (120 MB)
+      </a>
+      <a href="game/index.html" class="border-b border-dim text-xl transition-colors hover:border-paper">
+        Play in this browser
+      </a>
+    </div>
+  </section>
+
+  <section class="grid gap-12 px-6 py-20 sm:px-12 lg:grid-cols-[1fr_1.35fr] lg:gap-20 lg:px-20 lg:py-28">
+    <div class="max-w-[36rem]">
+      <h2 class="text-4xl leading-tight sm:text-5xl">She hears better than she sees</h2>
+      <p class="mt-6 text-dim">
+        November 1931. You are paid to spend a night listing the clocks in a condemned house. The family is gone. The mother is not. Shut doors behind you, go low, and when she comes into the room, get into a wardrobe and hold your breath.
+      </p>
+      <p class="mt-4 text-dim">Eight letters tell you what was done here. There are four ways the night can end.</p>
+    </div>
+    <dl class="grid content-start sm:grid-cols-2 sm:gap-x-12">
+      <div class="border-t border-line py-3">
+        <dt>Left stick</dt>
+        <dd class="text-dim">Move. Press it to run</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>Right stick</dt>
+        <dd class="text-dim">Look, and crank the music box. Press it to recentre the view</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>A</dt>
+        <dd class="text-dim">Use, open, take, hide</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>B</dt>
+        <dd class="text-dim">Crouch</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>X</dt>
+        <dd class="text-dim">Fit a fresh torch battery</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>Y</dt>
+        <dd class="text-dim">Journal, map and letters</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>LB</dt>
+        <dd class="text-dim">Torch on and off</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>RB</dt>
+        <dd class="text-dim">Hold to aim a bottle, release to throw</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>LT</dt>
+        <dd class="text-dim">Hold your breath</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>RT</dt>
+        <dd class="text-dim">Fire the camera flash</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>D-pad up</dt>
+        <dd class="text-dim">Wood's lamp, for hidden writing</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>D-pad left, right</dt>
+        <dd class="text-dim">Lean round corners</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>D-pad down</dt>
+        <dd class="text-dim">Smelling salts</dd>
+      </div>
+      <div class="border-t border-line py-3">
+        <dt>Start, View</dt>
+        <dd class="text-dim">Pause, and VR on or off</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="border-t border-line px-6 py-20 sm:px-12 lg:px-20 lg:py-28">
+    <h2 class="text-4xl leading-tight sm:text-5xl">Visitors&rsquo; book</h2>
+    <p class="mt-6 text-dim">No one has signed yet. Finish a night and your score appears here.</p>
+    <p class="mt-10 max-w-[44rem] text-dim">
+      Playing the installed app? Open this page on the same phone and press <button id="link-board" type="button" class="cursor-pointer border-b border-dim text-paper transition-colors hover:border-paper">Link scoreboard</button>. Until then the app keeps your scores on the phone.
+    </p>
+  </section>
+
+  <section class="grid gap-12 border-t border-line px-6 py-20 sm:px-12 lg:grid-cols-2 lg:gap-20 lg:px-20">
+    <div class="max-w-[36rem]">
+      <h2 class="text-3xl">Installing</h2>
+      <ol class="mt-5 list-decimal space-y-2 pl-6 text-dim">
+        <li>Tap Download on an Android phone (Android 8 or newer) and open the file.</li>
+        <li>If Android asks, allow your browser to install apps.</li>
+        <li>Pair a Bluetooth or USB controller, put on headphones, and open Hush, Wren.</li>
+      </ol>
+    </div>
+    <div class="max-w-[36rem]">
+      <h2 class="text-3xl">Playing in VR</h2>
+      <p class="mt-5 text-dim">With a phone: press View on the controller and slide the phone into a Cardboard-style viewer. Turn your head to look all the way round.</p>
+      <p class="mt-3 text-dim">With a Quest or other headset: open this page in the headset&rsquo;s browser, choose Play in this browser, then press View or turn VR on in Settings.</p>
+    </div>
+  </section>
+
+  <footer class="border-t border-line px-6 py-10 text-base text-dim sm:px-12 lg:px-20">
+    Models and textures from Poly Haven (CC0). Recordings from Kenney, qubodup, rubberduck and other OpenGameArt and Wikimedia Commons contributors (CC0 or public domain).
+  </footer>
+</main>
+<script>
+document.getElementById("link-board").addEventListener("click", function () {
+  window.location.href = "hushwren://link?server=" + encodeURIComponent(window.location.origin);
+});
+</script>
+</body>
+</html>
